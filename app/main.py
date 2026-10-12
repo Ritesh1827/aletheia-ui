@@ -10,6 +10,8 @@ from fastapi.staticfiles import StaticFiles
 from app import config
 from app.routes import explorer, lots, operations, redteam, verify
 
+import utils.transport
+import utils.session
 mimetypes.add_type("application/javascript", ".js")
 
 
