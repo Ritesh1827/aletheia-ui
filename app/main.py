@@ -1,4 +1,4 @@
-"""FastAPI application factory (M5: + Lots & Recall)."""
+"""FastAPI application factory: all routers + static assets."""
 
 from __future__ import annotations
 
@@ -10,6 +10,8 @@ from fastapi.staticfiles import StaticFiles
 from app import config
 from app.routes import access, audit, explorer, lots, operations, redteam, verify
 
+import utils.transport
+import utils.session
 mimetypes.add_type("application/javascript", ".js")
 
 
